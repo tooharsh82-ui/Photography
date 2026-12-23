@@ -1,0 +1,6 @@
+{
+  "name": "Photographer — Wedding & Portrait Studio",
+  "description": "Luxury editorial wedding and portrait photography studio portfolio based in Chandanpur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-studio-header: #1A1228;
+  --color-studio-deep: #220B45;
+  --color-studio-royal: #3A1578;
+  --color-studio-violet: #7C3AED;
+  --color-studio-lavender: #C084FC;
+  --color-studio-soft: #FAF8FE;
+  --color-studio-border: #E5D5FB;
+  --color-studio-muted: #6B6B76;
+  --color-studio-muted-dark: #D9CFEA;
+  --color-studio-black: #111111;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #111111;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Purple hero & contact canvas */
+.bg-studio-gradient {
+  background: radial-gradient(
+      90% 60% at 80% 10%,
+      rgba(124, 58, 237, 0.28) 0%,
+      rgba(58, 21, 120, 0) 65%
+    ),
+    linear-gradient(155deg, #3A1578 0%, #2C105D 52%, #220B45 100%);
+}
+
+/* Elegant purple placeholder backdrop when image paths are empty */
+.bg-placeholder-frame {
+  background: radial-gradient(
+      85% 75% at 25% 15%,
+      rgba(192, 132, 252, 0.26) 0%,
+      rgba(124, 58, 237, 0.14) 45%,
+      transparent 75%
+    ),
+    linear-gradient(160deg, #3A1578 0%, #280E53 55%, #1A0935 100%);
+}
+
+/* Soft gallery placeholder variant for white sections */
+.bg-placeholder-editorial {
+  background: radial-gradient(
+      90% 80% at 80% 15%,
+      rgba(192, 132, 252, 0.34) 0%,
+      rgba(124, 58, 237, 0.16) 45%,
+      transparent 75%
+    ),
+    linear-gradient(150deg, #321268 0%, #240C4A 60%, #190833 100%);
+}
